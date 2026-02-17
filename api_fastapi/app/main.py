@@ -6,7 +6,9 @@ from .db.session import engine
 from .routers.health import router as health_router
 from .routers.docs import router as docs_router
 
-load_dotenv()  # reads env if present in runtime
+##load_dotenv()  # reads env if present in runtime
+
+load_dotenv("infra/.env", override=True)
 
 app = FastAPI(title="PDF AI Actions API")
 
